@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.cache/
+.local/
+server/.cache-tests/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/local.properties
+android/.idea/
+*.jks
+*.keystore
